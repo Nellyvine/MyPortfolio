@@ -1,0 +1,511 @@
+/* ================================
+   Portfolio Colour and Font Variables
+================================ */
+
+:root {
+    --primary-color: #2563eb;
+    --primary-dark: #1e3a8a;
+    --accent-color: #14b8a6;
+    --heading-color: #172033;
+    --body-text-color: #4b5563;
+    --light-background: #f8fafc;
+    --soft-blue-background: #eff6ff;
+    --white-color: #ffffff;
+    --border-color: #dbe4ee;
+    --footer-background: #111827;
+}
+
+/* ================================
+   Main Portfolio Typography
+================================ */
+
+body {
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    color: var(--body-text-color);
+    background-color: var(--white-color);
+    line-height: 1.7;
+}
+
+h1,
+h2,
+h3 {
+    color: var(--heading-color);
+    font-weight: 700;
+}
+
+h2 {
+    position: relative;
+    margin-bottom: 1.5rem;
+}
+
+h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    margin-top: 0.6rem;
+    background-color: var(--accent-color);
+    border-radius: 10px;
+}
+
+.text-center h2::after {
+    margin-right: auto;
+    margin-left: auto;
+}
+
+/* ================================
+   Bio-Data Section
+================================ */
+
+#bio-data {
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(
+        135deg,
+        var(--soft-blue-background),
+        var(--white-color)
+    );
+}
+
+#bio-data h1 {
+    color: var(--primary-dark);
+    font-size: 3rem;
+    letter-spacing: -1px;
+}
+
+#bio-data .lead {
+    color: var(--primary-color);
+    font-weight: 600;
+}
+
+#bio-data img {
+    width: 100%;
+    max-width: 420px;
+    height: auto;
+    border: 6px solid var(--white-color);
+    border-radius: 24px;
+    object-fit: cover;
+}
+
+/* ================================
+   Education Section
+================================ */
+
+#education {
+    background-color: var(--light-background);
+}
+
+#education .table-responsive {
+    background-color: var(--white-color);
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(15, 23, 42, 0.08);
+    overflow-x: auto;
+}
+
+#education table {
+    margin-bottom: 0;
+}
+
+#education thead th {
+    color: var(--white-color);
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+#education tbody td {
+    color: var(--body-text-color);
+    vertical-align: middle;
+}
+
+/* ================================
+   Projects Section
+================================ */
+
+#projects {
+    background-color: var(--white-color);
+}
+
+/*
+   Layout layer control:
+   This selector directly controls the Bootstrap div wrappers
+   used to arrange project cards.
+*/
+
+#projects .row.g-4 {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: stretch;
+}
+
+#projects .row.g-4 > div {
+    display: flex;
+}
+
+#projects .card {
+    width: 100%;
+    overflow: hidden;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#projects .card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 16px 32px rgba(15, 23, 42, 0.15);
+}
+
+#projects .card-img-top {
+    width: 100%;
+    height: 220px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+#projects .card-title {
+    color: var(--primary-dark);
+    font-weight: 700;
+}
+
+#projects .card-text {
+    color: var(--body-text-color);
+}
+
+/* ================================
+   Skills Section
+================================ */
+
+#skills {
+    background-color: var(--soft-blue-background);
+}
+
+#skills .bg-white {
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+}
+
+#skills .badge {
+    display: inline-flex;
+    align-items: center;
+    min-height: 36px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    letter-spacing: 0.2px;
+    border-radius: 50px;
+}
+
+#skills .badge.bg-primary {
+    background-color: var(--primary-color) !important;
+}
+
+#skills .badge.bg-success {
+    background-color: var(--accent-color) !important;
+}
+
+/* ================================
+   Hobbies Section
+================================ */
+
+#hobbies {
+    background-color: var(--white-color);
+}
+
+#hobbies figure {
+    height: 100%;
+    padding: 1rem;
+    background-color: var(--light-background);
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+#hobbies figure:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.12);
+}
+
+.hobby-image {
+    width: 100%;
+    max-width: 100%;
+    height: 230px;
+    border-radius: 12px;
+    object-fit: cover;
+}
+
+#hobbies figcaption {
+    color: var(--primary-dark);
+    font-size: 1rem;
+}
+
+/* ================================
+   Contact Section
+================================ */
+
+#contact {
+    background: linear-gradient(
+        135deg,
+        var(--light-background),
+        var(--soft-blue-background)
+    );
+}
+
+#contact .bg-white {
+    border: 1px solid var(--border-color);
+    border-radius: 16px !important;
+}
+
+#contact address strong {
+    color: var(--primary-dark);
+}
+
+#contact address a {
+    color: var(--primary-color);
+    text-decoration: none;
+}
+
+#contact address a:hover {
+    color: var(--accent-color);
+    text-decoration: underline;
+}
+
+#contact .form-label {
+    color: var(--heading-color);
+    font-weight: 600;
+}
+
+#contact .form-control {
+    padding: 0.8rem 1rem;
+    border: 1px solid #cbd5e1;
+    border-radius: 10px;
+}
+
+#contact .form-control:focus {
+    border-color: var(--primary-color);
+    box-shadow: 0 0 0 0.2rem rgba(37, 99, 235, 0.2);
+}
+
+#contact .btn-primary {
+    padding: 0.75rem 1.5rem;
+    background-color: var(--primary-color);
+    border-color: var(--primary-color);
+    border-radius: 50px;
+    font-weight: 600;
+}
+
+#contact .btn-primary:hover {
+    background-color: var(--primary-dark);
+    border-color: var(--primary-dark);
+}
+
+/* ================================
+   Footer
+================================ */
+
+footer {
+    color: var(--white-color);
+    background-color: var(--footer-background) !important;
+}
+
+footer p {
+    color: #e5e7eb;
+}
+
+footer a {
+    color: var(--white-color) !important;
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: var(--accent-color) !important;
+}
+
+/* ================================
+   Shared Image Responsiveness
+================================ */
+
+#bio-data img,
+#projects img,
+#hobbies img {
+    max-width: 100%;
+    height: auto;
+}
+
+/* ================================
+   Desktop Devices
+   Screens 992px and wider
+================================ */
+
+@media screen and (min-width: 992px) {
+    #bio-data {
+        padding-top: 6rem;
+        padding-bottom: 6rem;
+    }
+
+    #bio-data h1 {
+        font-size: 3.2rem;
+    }
+
+    #bio-data img,
+    #projects img,
+    #hobbies img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #projects .card-img-top {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    .hobby-image {
+        height: 230px;
+        object-fit: cover;
+    }
+}
+
+/* ================================
+   Tablet Devices
+   Screens from 768px to 991px
+================================ */
+
+@media screen and (min-width: 768px) and (max-width: 991px) {
+    #bio-data {
+        min-height: auto;
+        padding-top: 4rem;
+        padding-bottom: 4rem;
+    }
+
+    #bio-data h1 {
+        font-size: 2.4rem;
+    }
+
+    #bio-data img,
+    #projects img,
+    #hobbies img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    #projects .card-img-top {
+        height: 210px;
+        object-fit: cover;
+    }
+
+    .hobby-image {
+        height: 220px;
+        object-fit: cover;
+    }
+
+    #skills .badge {
+        font-size: 0.85rem;
+    }
+
+    #contact .row {
+        align-items: stretch;
+    }
+}
+
+/* ================================
+   Mobile Devices
+   Screens below 768px
+================================ */
+
+@media screen and (max-width: 767px) {
+    body {
+        font-size: 0.95rem;
+    }
+
+    section {
+        width: 100%;
+        overflow: visible;
+    }
+
+    #bio-data {
+        min-height: auto;
+        padding-top: 3rem;
+        padding-bottom: 3rem;
+        text-align: center;
+    }
+
+    #bio-data h1 {
+        font-size: 2rem;
+        line-height: 1.2;
+    }
+
+    #bio-data .lead {
+        font-size: 1.05rem;
+    }
+
+    #bio-data img,
+    #projects img,
+    #hobbies img {
+        display: block;
+        width: 100%;
+        max-width: 100%;
+        height: auto;
+        margin-right: auto;
+        margin-left: auto;
+    }
+
+    #bio-data img {
+        max-width: 320px;
+    }
+
+    #projects .row.g-4 {
+        display: flex;
+        flex-direction: column;
+        flex-wrap: nowrap;
+    }
+
+    #projects .row.g-4 > div {
+        display: block;
+        width: 100%;
+    }
+
+    #projects .card-img-top {
+        height: auto;
+        max-height: none;
+        object-fit: contain;
+    }
+
+    #skills .d-flex {
+        justify-content: center;
+    }
+
+    #skills .badge {
+        font-size: 0.8rem;
+        white-space: normal;
+        text-align: center;
+    }
+
+    .hobby-image {
+        width: 100%;
+        height: auto;
+        object-fit: contain;
+    }
+
+    #education .table-responsive {
+        width: 100%;
+        overflow-x: auto;
+    }
+
+    #contact .btn-primary {
+        width: 100%;
+    }
+
+    footer nav {
+        display: flex;
+        flex-direction: column;
+        gap: 0.75rem;
+    }
+
+    footer nav a {
+        display: block;
+    }
+}
